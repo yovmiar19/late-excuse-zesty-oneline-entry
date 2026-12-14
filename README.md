@@ -11,7 +11,7 @@ Entry for the make.fun bounty
 `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR`
 (default `/output`):
 
-> Sorry I'm late, I got stuck behind a man teaching his toddler the revolving door, and the lesson had sequels.
+> Sorry I'm late, I got stuck behind a dad teaching his toddler the revolving door, and the lesson had sequels.
 
 Run it with:
 
